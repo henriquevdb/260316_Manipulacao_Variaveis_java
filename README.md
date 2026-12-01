@@ -14,6 +14,7 @@ bimestre.
 - Mostre todos os valores na tela.
 
 Declaração e inicialização de variáveis:
+
 5) Escreva e execute um programa em Java que inicie uma
 variável inteira n com 250 e armazene a divisão de n por
 3 numa variável double d e a multiplicação de n por
